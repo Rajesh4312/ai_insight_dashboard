@@ -1,0 +1,31 @@
+Date,Product,Category,Quantity,Price,Revenue,Customer,Region
+2024-01-01,Gaming Laptop,Electronics,1,1500,1500,Alice Johnson,North America
+2024-01-02,Office Chair,Furniture,2,250,500,Bob Smith,Europe
+2024-01-03,Wireless Mouse,Electronics,5,30,150,Charlie Brown,Asia
+2024-01-04,Standing Desk,Furniture,1,800,800,Diana Prince,North America
+2024-01-05,Mechanical Keyboard,Electronics,3,120,360,Eve Davis,Europe
+2024-01-06,Monitor 27",Electronics,2,400,800,Frank Miller,Asia
+2024-01-07,Desk Lamp,Furniture,4,45,180,Grace Lee,North America
+2024-01-08,Gaming Mouse,Electronics,6,80,480,Henry Wilson,Europe
+2024-01-09,Bookshelf,Furniture,1,200,200,Ivy Chen,Asia
+2024-01-10,USB Hub,Electronics,8,25,200,Jack Taylor,North America
+2024-01-15,Gaming Laptop,Electronics,2,1500,3000,Alice Johnson,North America
+2024-01-16,Office Chair,Furniture,3,250,750,Bob Smith,Europe
+2024-01-17,Wireless Mouse,Electronics,10,30,300,Charlie Brown,Asia
+2024-01-18,Standing Desk,Furniture,2,800,1600,Diana Prince,North America
+2024-01-19,Mechanical Keyboard,Electronics,5,120,600,Eve Davis,Europe
+2024-01-20,Monitor 27",Electronics,3,400,1200,Frank Miller,Asia
+2024-01-21,Desk Lamp,Furniture,6,45,270,Grace Lee,North America
+2024-01-22,Gaming Mouse,Electronics,8,80,640,Henry Wilson,Europe
+2024-01-23,Bookshelf,Furniture,2,200,400,Ivy Chen,Asia
+2024-01-24,USB Hub,Electronics,12,25,300,Jack Taylor,North America
+2024-02-01,Gaming Laptop,Electronics,3,1500,4500,Alice Johnson,North America
+2024-02-02,Office Chair,Furniture,4,250,1000,Bob Smith,Europe
+2024-02-03,Wireless Mouse,Electronics,15,30,450,Charlie Brown,Asia
+2024-02-04,Standing Desk,Furniture,3,800,2400,Diana Prince,North America
+2024-02-05,Mechanical Keyboard,Electronics,7,120,840,Eve Davis,Europe
+2024-02-06,Monitor 27",Electronics,4,400,1600,Frank Miller,Asia
+2024-02-07,Desk Lamp,Furniture,8,45,360,Grace Lee,North America
+2024-02-08,Gaming Mouse,Electronics,10,80,800,Henry Wilson,Europe
+2024-02-09,Bookshelf,Furniture,3,200,600,Ivy Chen,Asia
+2024-02-10,USB Hub,Electronics,16,25,400,Jack Taylor,North America
